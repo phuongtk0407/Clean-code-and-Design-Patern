@@ -8,12 +8,23 @@ Tài liệu này được sử dụng để ghi chú kiến thức về **Clean 
 ## 2. Clean Code
 
 ### 2.1. Nguyên tắc cơ bản
+- [ ] **Code Structure:**
+    <img width="558" height="436" alt="image" src="https://github.com/user-attachments/assets/2d4c25c2-374a-4682-b7ae-fb5ab66fdc5f" />
+
 - [ ] **Đặt tên dễ hiểu**
+      <img width="895" height="465" alt="image" src="https://github.com/user-attachments/assets/73148823-fea2-4ba9-8680-5bdba2e8237c" />
+
 - [ ] **Hàm ngắn gọn**
+      <img width="1006" height="467" alt="image" src="https://github.com/user-attachments/assets/17e30fea-37e6-4594-aead-1a1e026f121a" />
+
 - [ ] **Tránh lặp lại code (DRY)**
-- [ ] **Single Responsibility Principle (SRP)**
+- [ ] **Fomatting**
+      <img width="875" height="442" alt="image" src="https://github.com/user-attachments/assets/0600b33c-4c73-4326-9346-9076c36a95f8" />
+
 - [ ] **Code tự giải thích**
 - [ ] **Comment hợp lý, không thừa**
+      <img width="677" height="458" alt="image" src="https://github.com/user-attachments/assets/704e8503-19cd-47dd-950c-cbb55d8c2ba9" />
+
 
 ### 2.2. Quy tắc đặt tên
 - [ ] Tên biến: 
